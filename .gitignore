@@ -1,0 +1,16 @@
+tmp/
+.kiro
+docs
+scripts
+tests
+ch4_runlog.txt
+secrets_redacted.txt
+node_modules
+backend/.env*
+backend/src/__tests__
+backend/jest.config.js
+
+jest.config.ts
+jsconfig.json
+nodemon.json
+babel.config.js
